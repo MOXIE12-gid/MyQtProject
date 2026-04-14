@@ -2,7 +2,7 @@
 #define MYTCPSERVER_H
 
 #include <QTcpServer>
-#include <MyTcpSocket.h>
+#include "MyTcpSocket.h"
 #include <QList>
 #include <protocol.h>
 
