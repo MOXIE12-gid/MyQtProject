@@ -1,0 +1,18 @@
+# 忽略 Qt 项目文件
+*.pro.user
+*.pro.user.*
+*.user
+*.user.*
+
+#编译生成的文件 
+build-*
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+moc_*
+ui_*
+qrc_*
+Makefile
